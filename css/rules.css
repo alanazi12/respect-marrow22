@@ -1,0 +1,81 @@
+.rules {
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.rules h2 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 10px var(--glow-color);
+    animation: fadeInUp 0.8s ease;
+}
+
+.rules > p {
+    text-align: center;
+    color: var(--text-color);
+    opacity: 0.9;
+    margin-bottom: 3rem;
+    animation: fadeInUp 0.8s ease 0.2s;
+}
+
+.rules-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 1rem;
+}
+
+.rules-box {
+    background: var(--card-bg);
+    border-radius: 15px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(132, 0, 255, 0.1);
+    animation: fadeInUp 0.8s ease;
+}
+
+.rules-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    border-color: var(--primary-color);
+}
+
+.rules-box h3 {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    text-shadow: 0 0 5px var(--glow-color);
+}
+
+.rules-box ul {
+    list-style: none;
+}
+
+.rules-box ul li {
+    margin-bottom: 1rem;
+    padding-right: 1.5rem;
+    position: relative;
+    line-height: 1.6;
+}
+
+.rules-box ul li::before {
+    content: "•";
+    color: var(--primary-color);
+    position: absolute;
+    right: 0;
+    font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+    .rules-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .rules-box {
+        padding: 1.5rem;
+    }
+}
